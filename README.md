@@ -6,6 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-fadiabdaljawwad-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fadiabdaljawwad/)
 [![Email](https://img.shields.io/badge/Email-fadijawwad0%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:fadijawwad0@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-PDF-2E7D32?logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1jTeYPa0FYCkodGPt-IG07oc8ky025jSd/view?usp=sharing)
 
 ---
 
