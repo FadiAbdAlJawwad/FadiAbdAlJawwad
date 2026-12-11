@@ -5,6 +5,7 @@
 📍 Gaza, Palestine · Open to remote roles and freelance projects
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-fadiabdaljawwad-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fadiabdaljawwad/)
+[![Email](https://img.shields.io/badge/Email-fadijawwad0%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:fadijawwad0@gmail.com)
 
 ---
 
@@ -13,7 +14,7 @@
 - I build cross-platform mobile apps with Flutter and Dart, from sign-in and data model to release-ready screens.
 - I care about the parts users never see: clear layer boundaries, exact money handling, tested business rules, and secure configuration.
 - I write my design decisions down (ADRs, specs, acceptance criteria) so that a project stays easy to review and to hand over.
-- BSc in Information Technology, Al-Azhar University – Gaza (2025). Two years of hands-on Flutter training at Talent Valley, Gaza.
+- BSc in Information Technology, Al-Azhar University – Gaza (2025). Two years of hands-on Flutter training at Talents Valley Training Center, Gaza.
 
 ## Featured projects
 
