@@ -49,4 +49,4 @@ Two-sided marketplace for customers and car showrooms, with separate buy and ren
 ## Currently
 
 - Building the local-first data layer of FinTrack AI, one feature at a time.
-- Learning Python and SQL to add backend and applied-AI work alongside Flutter.
+- Applied-AI work alongside Flutter.
